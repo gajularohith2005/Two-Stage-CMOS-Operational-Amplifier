@@ -40,11 +40,8 @@ The amplifier meets every target specification at a 1.8 V supply driving a 10 pF
 
 **Model parameters:** µ<sub>n</sub>C<sub>ox</sub> = 170 µA/V², µ<sub>p</sub>C<sub>ox</sub> = 60 µA/V², |V<sub>TH</sub>| = 0.45 V, λ<sub>n</sub> = 0.04 V⁻¹, λ<sub>p</sub> = 0.05 V⁻¹, all L = 1 µm.
 
-![Schematic](images/fig1_schematic.png)
+<img width="1262" height="712" alt="image" src="https://github.com/user-attachments/assets/21c81dc5-58b7-470b-9e62-752d4a342ef8" />
 
-*Schematic of the two-stage opamp with W/L, C<sub>c</sub>, R<sub>z</sub>, I<sub>ref</sub> and C<sub>L</sub> labelled.*
-
-![Test bench](images/fig2_testbench.png)
 
 *Test benches used for DC/AC (a) and transient slew-rate (b) analysis.*
 
