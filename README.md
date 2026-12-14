@@ -132,7 +132,8 @@ Values below are the simulated DC operating-point results (r<sub>o</sub> = 1/g<s
 | M6 | 0.647 | 0.900 | 0.197 | 85.24 | Saturation |
 | M7 | 0.597 | 0.900 | 0.147 | 85.24 | Saturation |
 
-![DC operating point](images/fig3_dc_op.png)
+<img width="840" height="611" alt="two_op_amp_vtc" src="https://github.com/user-attachments/assets/32edd35c-5e39-4c59-b4dd-babf976ced04" />
+
 
 All devices operate in saturation (|V<sub>DS</sub>| > |V<sub>OV</sub>|); M5 has the smallest margin (0.199 V vs 0.147 V). Node n1 (0.647 V) sits within 3 mV of V<sub>GS3</sub> and I<sub>6</sub> = I<sub>7</sub>, so the systematic input-referred offset is only about 0.12 mV.
 
@@ -144,9 +145,10 @@ All devices operate in saturation (|V<sub>DS</sub>| > |V<sub>OV</sub>|); M5 has 
 
 The test bench closes a DC-only feedback loop (1 GH inductor plus a 0.65 V level shift) so the output settles at 0.9 V, while a 1 F capacitor holds the inverting input at AC ground. This gives the true open-loop response around a correctly biased operating point.
 
-![Open-loop gain](images/fig4_gain.png)
+<img width="840" height="611" alt="two_op_amp_db vs frequency" src="https://github.com/user-attachments/assets/d217854c-346c-4752-88aa-b9cd1458152c" />
 
-![Phase response](images/fig5_phase.png)
+
+
 
 | Parameter | Calculated | Simulated |
 | --- | --- | --- |
@@ -163,7 +165,7 @@ Simulation agrees with hand calculation to within about 1 dB (gain), 3% (GBW) an
 
 The test bench is open-loop with C<sub>L</sub> = 10 pF and a differential pulse of ±1.2 V (10 ns rise/fall). A unity-gain buffer cannot be overdriven enough, since the PMOS input range is only about 0 to 0.3 V.
 
-![Transient response](images/fig6_transient.png)
+
 
 | Parameter | Calculation | Value |
 | --- | --- | --- |
@@ -185,9 +187,10 @@ Slopes are measured between 20% and 80% of the output swing. The measured SR sit
 
 Without device capacitances, the analysis gives p<sub>2</sub> = 13.9 MHz and an LHP zero near 1.2 GHz, matching the hand formulas. Gate and overlap capacitances pull p<sub>2</sub> down to 11.6 MHz and the zero down to 15.4 MHz. The flicker-noise coefficient is a model parameter set for a ~10 kHz 1/f corner, so the 1/f portion is indicative only.
 
-![Pole-zero analysis](images/fig7_pole_zero.png)
+<img width="840" height="626" alt="two_op_amp_phase vs frequency" src="https://github.com/user-attachments/assets/25d8f840-2eac-40b9-823d-8555c147d6dd" />
 
-![Input-referred noise](images/fig8_noise.png)
+
+
 
 ## Conclusion
 
